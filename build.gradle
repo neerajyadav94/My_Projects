@@ -2,8 +2,6 @@ plugins {
     id 'java'
 }
 
-
-
 // Apply the java plugin to add support for Java
 apply plugin: 'java'
 apply plugin: 'application'
@@ -19,7 +17,7 @@ repositories {
 
 dependencies {
 
-    testImplementation 'org.testng:testng:6.9.10'
+    testImplementation group: 'org.testng', name: 'testng', version: '6.9.10'
 
     // https://mvnrepository.com/artifact/org.seleniumhq.selenium/selenium-java
     implementation 'org.seleniumhq.selenium:selenium-java:4.21.0'
@@ -57,7 +55,12 @@ test {
 
 }
 
-mainClassName = 'demo.App'
+application{
+
+    mainClassName = 'demo.App'
+}
+
+
 
 checkstyle {
     toolVersion = '8.45' // Check for the latest version compatible with your setup

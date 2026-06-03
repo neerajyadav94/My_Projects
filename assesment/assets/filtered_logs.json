@@ -1,0 +1,220 @@
+{
+    "actions": [
+        {
+            "COMMAND": null,
+            "RESPONSE": null
+        },
+        {
+            "COMMAND": "[1780493323.052][INFO]: [940ca2afba045faf8b62699017acfd04] COMMAND InitSession {\n   \"capabilities\": {\n      \"firstMatch\": [ {\n         \"browserName\": \"chrome\",\n         \"goog:chromeOptions\": {\n            \"args\": [ \"--remote-allow-origins=*\" ],\n            \"binary\": \"C:\\\\Program Files\\\\Google\\\\Chrome\\\\Application\\\\chrome.exe\",\n            \"extensions\": [  ]\n         },\n         \"goog:loggingPrefs\": {\n            \"browser\": \"ALL\",\n            \"driver\": \"ALL\"\n         }\n      } ]\n   }\n}\n",
+            "RESPONSE": "[1780493323.650][INFO]: [940ca2afba045faf8b62699017acfd04] RESPONSE InitSession {\n   \"capabilities\": {\n      \"acceptInsecureCerts\": false,\n      \"browserName\": \"chrome\",\n      \"browserVersion\": \"148.0.7778.179\",\n      \"chrome\": {\n         \"chromedriverVersion\": \"148.0.7778.178 (d096af1c9e98c45c3596e59620622b1a049bfecb-refs/branch-heads/7778@{#3196})\",\n         \"userDataDir\": \"C:\\\\Users\\\\91704\\\\AppData\\\\Local\\\\Temp\\\\scoped_dir16568_1752696\"\n      },\n      \"fedcm:accounts\": true,\n      \"goog:chromeOptions\": {\n         \"debuggerAddress\": \"localhost:55073\"\n      },\n      \"goog:processID\": 5140,\n      \"networkConnectionEnabled\": false,\n      \"pageLoadStrategy\": \"normal\",\n      \"platformName\": \"windows\",\n      \"proxy\": {\n      },\n      \"setWindowRect\": true,\n      \"strictFileInteractability\": false,\n      \"timeouts\": {\n         \"implicit\": 0,\n         \"pageLoad\": 300000,\n         \"script\": 30000\n      },\n      \"unhandledPromptBehavior\": \"dismiss and notify\",\n      \"webauthn:extension:credBlob\": true,\n      \"webauthn:extension:largeBlob\": true,\n      \"webauthn:extension:minPinLength\": true,\n      \"webauthn:extension:prf\": true,\n      \"~~~\": \"...\"\n   },\n   \"sessionId\": \"940ca2afba045faf8b62699017acfd04\"\n}\n"
+        },
+        {
+            "COMMAND": "[1780493323.781][INFO]: [940ca2afba045faf8b62699017acfd04] COMMAND MaximizeWindow {\n}\n",
+            "RESPONSE": "[1780493323.813][INFO]: [940ca2afba045faf8b62699017acfd04] RESPONSE MaximizeWindow {\n   \"height\": 688,\n   \"width\": 1296,\n   \"x\": -7,\n   \"y\": -7\n}\n"
+        },
+        {
+            "COMMAND": "[1780493323.824][INFO]: [940ca2afba045faf8b62699017acfd04] COMMAND Navigate {\n   \"url\": \"https://docs.google.com/forms/d/e/1FAIpQLSep9LTMntH5YqIXa5nkiPKSs283kdwitBBhXWyZdAS-e4CxBQ/viewform\"\n}\n",
+            "RESPONSE": "[1780493324.931][INFO]: [940ca2afba045faf8b62699017acfd04] RESPONSE Navigate\n"
+        },
+        {
+            "COMMAND": "[1780493324.938][INFO]: [940ca2afba045faf8b62699017acfd04] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@data-params, 'Name')]//input\"\n}\n",
+            "RESPONSE": "[1780493324.954][INFO]: [940ca2afba045faf8b62699017acfd04] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.1AF184FDD557B5AF9633808287911519.d.866819DD6D0BA734E8BE0BF4AAF7B437.e.8\"\n}\n"
+        },
+        {
+            "COMMAND": "[1780493324.994][INFO]: [940ca2afba045faf8b62699017acfd04] COMMAND IsElementEnabled {\n   \"id\": \"f.1AF184FDD557B5AF9633808287911519.d.866819DD6D0BA734E8BE0BF4AAF7B437.e.8\"\n}\n",
+            "RESPONSE": "[1780493325.142][INFO]: [940ca2afba045faf8b62699017acfd04] RESPONSE IsElementEnabled true\n"
+        },
+        {
+            "COMMAND": "[1780493327.162][INFO]: [940ca2afba045faf8b62699017acfd04] COMMAND ClearElement {\n   \"id\": \"f.1AF184FDD557B5AF9633808287911519.d.866819DD6D0BA734E8BE0BF4AAF7B437.e.8\"\n}\n",
+            "RESPONSE": "[1780493327.213][INFO]: [940ca2afba045faf8b62699017acfd04] RESPONSE ClearElement\n"
+        },
+        {
+            "COMMAND": "[1780493327.216][INFO]: [940ca2afba045faf8b62699017acfd04] COMMAND ClickElement {\n   \"id\": \"f.1AF184FDD557B5AF9633808287911519.d.866819DD6D0BA734E8BE0BF4AAF7B437.e.8\"\n}\n",
+            "RESPONSE": "[1780493327.310][INFO]: [940ca2afba045faf8b62699017acfd04] RESPONSE ClickElement\n"
+        },
+        {
+            "COMMAND": "[1780493327.333][INFO]: [940ca2afba045faf8b62699017acfd04] COMMAND TypeElement {\n   \"id\": \"f.1AF184FDD557B5AF9633808287911519.d.866819DD6D0BA734E8BE0BF4AAF7B437.e.8\",\n   \"text\": \"Crio Learner\",\n   \"value\": [ \"C\", \"r\", \"i\", \"o\", \" \", \"L\", \"e\", \"a\", \"r\", \"n\", \"e\", \"r\" ]\n}\n",
+            "RESPONSE": "[1780493327.395][INFO]: [940ca2afba045faf8b62699017acfd04] RESPONSE TypeElement\n"
+        },
+        {
+            "COMMAND": "[1780493327.399][INFO]: [940ca2afba045faf8b62699017acfd04] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@data-params, 'practicing')]//textarea\"\n}\n",
+            "RESPONSE": "[1780493327.412][INFO]: [940ca2afba045faf8b62699017acfd04] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.1AF184FDD557B5AF9633808287911519.d.866819DD6D0BA734E8BE0BF4AAF7B437.e.9\"\n}\n"
+        },
+        {
+            "COMMAND": "[1780493327.430][INFO]: [940ca2afba045faf8b62699017acfd04] COMMAND IsElementEnabled {\n   \"id\": \"f.1AF184FDD557B5AF9633808287911519.d.866819DD6D0BA734E8BE0BF4AAF7B437.e.8\"\n}\n",
+            "RESPONSE": "[1780493327.438][INFO]: [940ca2afba045faf8b62699017acfd04] RESPONSE IsElementEnabled true\n"
+        },
+        {
+            "COMMAND": "[1780493329.456][INFO]: [940ca2afba045faf8b62699017acfd04] COMMAND ClearElement {\n   \"id\": \"f.1AF184FDD557B5AF9633808287911519.d.866819DD6D0BA734E8BE0BF4AAF7B437.e.8\"\n}\n",
+            "RESPONSE": "[1780493329.507][INFO]: [940ca2afba045faf8b62699017acfd04] RESPONSE ClearElement\n"
+        },
+        {
+            "COMMAND": "[1780493329.510][INFO]: [940ca2afba045faf8b62699017acfd04] COMMAND ClickElement {\n   \"id\": \"f.1AF184FDD557B5AF9633808287911519.d.866819DD6D0BA734E8BE0BF4AAF7B437.e.8\"\n}\n",
+            "RESPONSE": "[1780493329.618][INFO]: [940ca2afba045faf8b62699017acfd04] RESPONSE ClickElement\n"
+        },
+        {
+            "COMMAND": "[1780493329.640][INFO]: [940ca2afba045faf8b62699017acfd04] COMMAND IsElementEnabled {\n   \"id\": \"f.1AF184FDD557B5AF9633808287911519.d.866819DD6D0BA734E8BE0BF4AAF7B437.e.9\"\n}\n",
+            "RESPONSE": "[1780493329.653][INFO]: [940ca2afba045faf8b62699017acfd04] RESPONSE IsElementEnabled true\n"
+        },
+        {
+            "COMMAND": "[1780493331.677][INFO]: [940ca2afba045faf8b62699017acfd04] COMMAND ClearElement {\n   \"id\": \"f.1AF184FDD557B5AF9633808287911519.d.866819DD6D0BA734E8BE0BF4AAF7B437.e.9\"\n}\n",
+            "RESPONSE": "[1780493331.715][INFO]: [940ca2afba045faf8b62699017acfd04] RESPONSE ClearElement\n"
+        },
+        {
+            "COMMAND": "[1780493331.718][INFO]: [940ca2afba045faf8b62699017acfd04] COMMAND ClickElement {\n   \"id\": \"f.1AF184FDD557B5AF9633808287911519.d.866819DD6D0BA734E8BE0BF4AAF7B437.e.9\"\n}\n",
+            "RESPONSE": "[1780493331.844][INFO]: [940ca2afba045faf8b62699017acfd04] RESPONSE ClickElement\n"
+        },
+        {
+            "COMMAND": "[1780493331.866][INFO]: [940ca2afba045faf8b62699017acfd04] COMMAND TypeElement {\n   \"id\": \"f.1AF184FDD557B5AF9633808287911519.d.866819DD6D0BA734E8BE0BF4AAF7B437.e.9\",\n   \"text\": \"I want to be the best QA Engineer! 17105720211780493324\",\n   \"value\": [ \"I\", \" \", \"w\", \"a\", \"n\", \"t\", \" \", \"t\", \"o\", \" \", \"b\", \"e\", \" \", \"t\", \"h\", \"e\", \" \", \"b\", \"e\", \"s\", \"t\", \" \", \"Q\", \"A\", \" \", \"E\", \"n\", \"g\", \"i\", \"n\", \"e\", \"e\", \"r\", \"!\", \" \", \"1\", \"7\", \"1\", \"0\", \"5\", \"7\", \"2\", \"0\", \"2\", \"1\", \"1\", \"7\", \"8\", \"0\", \"4\", \"9\", \"3\", \"3\", \"2\", \"4\" ]\n}\n",
+            "RESPONSE": "[1780493332.197][INFO]: [940ca2afba045faf8b62699017acfd04] RESPONSE TypeElement\n"
+        },
+        {
+            "COMMAND": "[1780493332.204][INFO]: [940ca2afba045faf8b62699017acfd04] COMMAND FindElement {\n   \"using\": \"css selector\",\n   \"value\": \"#i22\"\n}\n",
+            "RESPONSE": "[1780493332.245][INFO]: [940ca2afba045faf8b62699017acfd04] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.1AF184FDD557B5AF9633808287911519.d.866819DD6D0BA734E8BE0BF4AAF7B437.e.50\"\n}\n"
+        },
+        {
+            "COMMAND": "[1780493332.266][INFO]: [940ca2afba045faf8b62699017acfd04] COMMAND IsElementEnabled {\n   \"id\": \"f.1AF184FDD557B5AF9633808287911519.d.866819DD6D0BA734E8BE0BF4AAF7B437.e.50\"\n}\n",
+            "RESPONSE": "[1780493332.279][INFO]: [940ca2afba045faf8b62699017acfd04] RESPONSE IsElementEnabled true\n"
+        },
+        {
+            "COMMAND": "[1780493334.300][INFO]: [940ca2afba045faf8b62699017acfd04] COMMAND ClearElement {\n   \"id\": \"f.1AF184FDD557B5AF9633808287911519.d.866819DD6D0BA734E8BE0BF4AAF7B437.e.50\"\n}\n",
+            "RESPONSE": "[1780493334.334][INFO]: [940ca2afba045faf8b62699017acfd04] RESPONSE ClearElement ERROR invalid element state\n  (Session info: chrome=148.0.7778.179)\n"
+        },
+        {
+            "COMMAND": "[1780493334.402][INFO]: [940ca2afba045faf8b62699017acfd04] COMMAND FindElement {\n   \"using\": \"css selector\",\n   \"value\": \"#i34\"\n}\n",
+            "RESPONSE": "[1780493334.421][INFO]: [940ca2afba045faf8b62699017acfd04] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.1AF184FDD557B5AF9633808287911519.d.866819DD6D0BA734E8BE0BF4AAF7B437.e.56\"\n}\n"
+        },
+        {
+            "COMMAND": "[1780493334.453][INFO]: [940ca2afba045faf8b62699017acfd04] COMMAND IsElementEnabled {\n   \"id\": \"f.1AF184FDD557B5AF9633808287911519.d.866819DD6D0BA734E8BE0BF4AAF7B437.e.56\"\n}\n",
+            "RESPONSE": "[1780493334.468][INFO]: [940ca2afba045faf8b62699017acfd04] RESPONSE IsElementEnabled true\n"
+        },
+        {
+            "COMMAND": "[1780493336.505][INFO]: [940ca2afba045faf8b62699017acfd04] COMMAND ClearElement {\n   \"id\": \"f.1AF184FDD557B5AF9633808287911519.d.866819DD6D0BA734E8BE0BF4AAF7B437.e.56\"\n}\n",
+            "RESPONSE": "[1780493336.525][INFO]: [940ca2afba045faf8b62699017acfd04] RESPONSE ClearElement ERROR invalid element state\n  (Session info: chrome=148.0.7778.179)\n"
+        },
+        {
+            "COMMAND": "[1780493336.553][INFO]: [940ca2afba045faf8b62699017acfd04] COMMAND FindElement {\n   \"using\": \"css selector\",\n   \"value\": \"#i37\"\n}\n",
+            "RESPONSE": "[1780493336.569][INFO]: [940ca2afba045faf8b62699017acfd04] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.1AF184FDD557B5AF9633808287911519.d.866819DD6D0BA734E8BE0BF4AAF7B437.e.58\"\n}\n"
+        },
+        {
+            "COMMAND": "[1780493336.592][INFO]: [940ca2afba045faf8b62699017acfd04] COMMAND IsElementEnabled {\n   \"id\": \"f.1AF184FDD557B5AF9633808287911519.d.866819DD6D0BA734E8BE0BF4AAF7B437.e.58\"\n}\n",
+            "RESPONSE": "[1780493336.602][INFO]: [940ca2afba045faf8b62699017acfd04] RESPONSE IsElementEnabled true\n"
+        },
+        {
+            "COMMAND": "[1780493338.625][INFO]: [940ca2afba045faf8b62699017acfd04] COMMAND ClearElement {\n   \"id\": \"f.1AF184FDD557B5AF9633808287911519.d.866819DD6D0BA734E8BE0BF4AAF7B437.e.58\"\n}\n",
+            "RESPONSE": "[1780493338.643][INFO]: [940ca2afba045faf8b62699017acfd04] RESPONSE ClearElement ERROR invalid element state\n  (Session info: chrome=148.0.7778.179)\n"
+        },
+        {
+            "COMMAND": "[1780493338.667][INFO]: [940ca2afba045faf8b62699017acfd04] COMMAND FindElement {\n   \"using\": \"css selector\",\n   \"value\": \"#i43\"\n}\n",
+            "RESPONSE": "[1780493338.681][INFO]: [940ca2afba045faf8b62699017acfd04] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.1AF184FDD557B5AF9633808287911519.d.866819DD6D0BA734E8BE0BF4AAF7B437.e.62\"\n}\n"
+        },
+        {
+            "COMMAND": "[1780493338.703][INFO]: [940ca2afba045faf8b62699017acfd04] COMMAND IsElementEnabled {\n   \"id\": \"f.1AF184FDD557B5AF9633808287911519.d.866819DD6D0BA734E8BE0BF4AAF7B437.e.62\"\n}\n",
+            "RESPONSE": "[1780493338.714][INFO]: [940ca2afba045faf8b62699017acfd04] RESPONSE IsElementEnabled true\n"
+        },
+        {
+            "COMMAND": "[1780493340.741][INFO]: [940ca2afba045faf8b62699017acfd04] COMMAND ClearElement {\n   \"id\": \"f.1AF184FDD557B5AF9633808287911519.d.866819DD6D0BA734E8BE0BF4AAF7B437.e.62\"\n}\n",
+            "RESPONSE": "[1780493340.763][INFO]: [940ca2afba045faf8b62699017acfd04] RESPONSE ClearElement ERROR invalid element state\n  (Session info: chrome=148.0.7778.179)\n"
+        },
+        {
+            "COMMAND": "[1780493340.791][INFO]: [940ca2afba045faf8b62699017acfd04] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listbox']/div\"\n}\n",
+            "RESPONSE": "[1780493340.805][INFO]: [940ca2afba045faf8b62699017acfd04] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.1AF184FDD557B5AF9633808287911519.d.866819DD6D0BA734E8BE0BF4AAF7B437.e.114\"\n}\n"
+        },
+        {
+            "COMMAND": "[1780493340.831][INFO]: [940ca2afba045faf8b62699017acfd04] COMMAND IsElementEnabled {\n   \"id\": \"f.1AF184FDD557B5AF9633808287911519.d.866819DD6D0BA734E8BE0BF4AAF7B437.e.114\"\n}\n",
+            "RESPONSE": "[1780493340.840][INFO]: [940ca2afba045faf8b62699017acfd04] RESPONSE IsElementEnabled true\n"
+        },
+        {
+            "COMMAND": "[1780493342.872][INFO]: [940ca2afba045faf8b62699017acfd04] COMMAND ClearElement {\n   \"id\": \"f.1AF184FDD557B5AF9633808287911519.d.866819DD6D0BA734E8BE0BF4AAF7B437.e.114\"\n}\n",
+            "RESPONSE": "[1780493342.896][INFO]: [940ca2afba045faf8b62699017acfd04] RESPONSE ClearElement ERROR invalid element state\n  (Session info: chrome=148.0.7778.179)\n"
+        },
+        {
+            "COMMAND": "[1780493342.923][INFO]: [940ca2afba045faf8b62699017acfd04] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listbox']//div[@role='option']//span[text()='Mr']\"\n}\n",
+            "RESPONSE": "[1780493342.936][INFO]: [940ca2afba045faf8b62699017acfd04] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.1AF184FDD557B5AF9633808287911519.d.866819DD6D0BA734E8BE0BF4AAF7B437.e.116\"\n}\n"
+        },
+        {
+            "COMMAND": "[1780493343.460][INFO]: [940ca2afba045faf8b62699017acfd04] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listbox']//div[@role='option']//span[text()='Mr']\"\n}\n",
+            "RESPONSE": "[1780493343.474][INFO]: [940ca2afba045faf8b62699017acfd04] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.1AF184FDD557B5AF9633808287911519.d.866819DD6D0BA734E8BE0BF4AAF7B437.e.119\"\n}\n"
+        },
+        {
+            "COMMAND": "[1780493343.497][INFO]: [940ca2afba045faf8b62699017acfd04] COMMAND IsElementEnabled {\n   \"id\": \"f.1AF184FDD557B5AF9633808287911519.d.866819DD6D0BA734E8BE0BF4AAF7B437.e.119\"\n}\n",
+            "RESPONSE": "[1780493343.505][INFO]: [940ca2afba045faf8b62699017acfd04] RESPONSE IsElementEnabled true\n"
+        },
+        {
+            "COMMAND": "[1780493343.530][INFO]: [940ca2afba045faf8b62699017acfd04] COMMAND IsElementEnabled {\n   \"id\": \"f.1AF184FDD557B5AF9633808287911519.d.866819DD6D0BA734E8BE0BF4AAF7B437.e.119\"\n}\n",
+            "RESPONSE": "[1780493343.539][INFO]: [940ca2afba045faf8b62699017acfd04] RESPONSE IsElementEnabled true\n"
+        },
+        {
+            "COMMAND": "[1780493345.560][INFO]: [940ca2afba045faf8b62699017acfd04] COMMAND ClearElement {\n   \"id\": \"f.1AF184FDD557B5AF9633808287911519.d.866819DD6D0BA734E8BE0BF4AAF7B437.e.119\"\n}\n",
+            "RESPONSE": "[1780493345.583][INFO]: [940ca2afba045faf8b62699017acfd04] RESPONSE ClearElement ERROR invalid element state\n  (Session info: chrome=148.0.7778.179)\n"
+        },
+        {
+            "COMMAND": "[1780493345.619][INFO]: [940ca2afba045faf8b62699017acfd04] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div/*[@type ='date']\"\n}\n",
+            "RESPONSE": "[1780493345.635][INFO]: [940ca2afba045faf8b62699017acfd04] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.1AF184FDD557B5AF9633808287911519.d.866819DD6D0BA734E8BE0BF4AAF7B437.e.10\"\n}\n"
+        },
+        {
+            "COMMAND": "[1780493345.663][INFO]: [940ca2afba045faf8b62699017acfd04] COMMAND TypeElement {\n   \"id\": \"f.1AF184FDD557B5AF9633808287911519.d.866819DD6D0BA734E8BE0BF4AAF7B437.e.10\",\n   \"text\": \"05/27/2026\",\n   \"value\": [ \"0\", \"5\", \"/\", \"2\", \"7\", \"/\", \"2\", \"0\", \"2\", \"6\" ]\n}\n",
+            "RESPONSE": "[1780493345.751][INFO]: [940ca2afba045faf8b62699017acfd04] RESPONSE TypeElement\n"
+        },
+        {
+            "COMMAND": "[1780493345.757][INFO]: [940ca2afba045faf8b62699017acfd04] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@data-params,'time')]//input[@aria-label='Hour']\"\n}\n",
+            "RESPONSE": "[1780493345.770][INFO]: [940ca2afba045faf8b62699017acfd04] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.1AF184FDD557B5AF9633808287911519.d.866819DD6D0BA734E8BE0BF4AAF7B437.e.11\"\n}\n"
+        },
+        {
+            "COMMAND": "[1780493345.791][INFO]: [940ca2afba045faf8b62699017acfd04] COMMAND IsElementEnabled {\n   \"id\": \"f.1AF184FDD557B5AF9633808287911519.d.866819DD6D0BA734E8BE0BF4AAF7B437.e.11\"\n}\n",
+            "RESPONSE": "[1780493345.800][INFO]: [940ca2afba045faf8b62699017acfd04] RESPONSE IsElementEnabled true\n"
+        },
+        {
+            "COMMAND": "[1780493347.835][INFO]: [940ca2afba045faf8b62699017acfd04] COMMAND ClearElement {\n   \"id\": \"f.1AF184FDD557B5AF9633808287911519.d.866819DD6D0BA734E8BE0BF4AAF7B437.e.11\"\n}\n",
+            "RESPONSE": "[1780493347.879][INFO]: [940ca2afba045faf8b62699017acfd04] RESPONSE ClearElement\n"
+        },
+        {
+            "COMMAND": "[1780493347.883][INFO]: [940ca2afba045faf8b62699017acfd04] COMMAND ClickElement {\n   \"id\": \"f.1AF184FDD557B5AF9633808287911519.d.866819DD6D0BA734E8BE0BF4AAF7B437.e.11\"\n}\n",
+            "RESPONSE": "[1780493348.025][INFO]: [940ca2afba045faf8b62699017acfd04] RESPONSE ClickElement\n"
+        },
+        {
+            "COMMAND": "[1780493348.049][INFO]: [940ca2afba045faf8b62699017acfd04] COMMAND TypeElement {\n   \"id\": \"f.1AF184FDD557B5AF9633808287911519.d.866819DD6D0BA734E8BE0BF4AAF7B437.e.11\",\n   \"text\": \"07\",\n   \"value\": [ \"0\", \"7\" ]\n}\n",
+            "RESPONSE": "[1780493348.096][INFO]: [940ca2afba045faf8b62699017acfd04] RESPONSE TypeElement\n"
+        },
+        {
+            "COMMAND": "[1780493348.102][INFO]: [940ca2afba045faf8b62699017acfd04] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@data-params,'time')]//input[@aria-label='Minute']\"\n}\n",
+            "RESPONSE": "[1780493348.116][INFO]: [940ca2afba045faf8b62699017acfd04] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.1AF184FDD557B5AF9633808287911519.d.866819DD6D0BA734E8BE0BF4AAF7B437.e.12\"\n}\n"
+        },
+        {
+            "COMMAND": "[1780493348.143][INFO]: [940ca2afba045faf8b62699017acfd04] COMMAND IsElementEnabled {\n   \"id\": \"f.1AF184FDD557B5AF9633808287911519.d.866819DD6D0BA734E8BE0BF4AAF7B437.e.12\"\n}\n",
+            "RESPONSE": "[1780493348.156][INFO]: [940ca2afba045faf8b62699017acfd04] RESPONSE IsElementEnabled true\n"
+        },
+        {
+            "COMMAND": "[1780493350.179][INFO]: [940ca2afba045faf8b62699017acfd04] COMMAND ClearElement {\n   \"id\": \"f.1AF184FDD557B5AF9633808287911519.d.866819DD6D0BA734E8BE0BF4AAF7B437.e.12\"\n}\n",
+            "RESPONSE": "[1780493350.251][INFO]: [940ca2afba045faf8b62699017acfd04] RESPONSE ClearElement\n"
+        },
+        {
+            "COMMAND": "[1780493350.256][INFO]: [940ca2afba045faf8b62699017acfd04] COMMAND ClickElement {\n   \"id\": \"f.1AF184FDD557B5AF9633808287911519.d.866819DD6D0BA734E8BE0BF4AAF7B437.e.12\"\n}\n",
+            "RESPONSE": "[1780493350.380][INFO]: [940ca2afba045faf8b62699017acfd04] RESPONSE ClickElement\n"
+        },
+        {
+            "COMMAND": "[1780493350.405][INFO]: [940ca2afba045faf8b62699017acfd04] COMMAND TypeElement {\n   \"id\": \"f.1AF184FDD557B5AF9633808287911519.d.866819DD6D0BA734E8BE0BF4AAF7B437.e.12\",\n   \"text\": \"30\",\n   \"value\": [ \"3\", \"0\" ]\n}\n",
+            "RESPONSE": "[1780493350.448][INFO]: [940ca2afba045faf8b62699017acfd04] RESPONSE TypeElement\n"
+        },
+        {
+            "COMMAND": "[1780493350.454][INFO]: [940ca2afba045faf8b62699017acfd04] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div//span[text()='Submit']\"\n}\n",
+            "RESPONSE": "[1780493350.470][INFO]: [940ca2afba045faf8b62699017acfd04] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.1AF184FDD557B5AF9633808287911519.d.866819DD6D0BA734E8BE0BF4AAF7B437.e.149\"\n}\n"
+        },
+        {
+            "COMMAND": "[1780493350.502][INFO]: [940ca2afba045faf8b62699017acfd04] COMMAND IsElementEnabled {\n   \"id\": \"f.1AF184FDD557B5AF9633808287911519.d.866819DD6D0BA734E8BE0BF4AAF7B437.e.149\"\n}\n",
+            "RESPONSE": "[1780493350.512][INFO]: [940ca2afba045faf8b62699017acfd04] RESPONSE IsElementEnabled true\n"
+        },
+        {
+            "COMMAND": "[1780493352.546][INFO]: [940ca2afba045faf8b62699017acfd04] COMMAND ClearElement {\n   \"id\": \"f.1AF184FDD557B5AF9633808287911519.d.866819DD6D0BA734E8BE0BF4AAF7B437.e.149\"\n}\n",
+            "RESPONSE": "[1780493352.570][INFO]: [940ca2afba045faf8b62699017acfd04] RESPONSE ClearElement ERROR invalid element state\n  (Session info: chrome=148.0.7778.179)\n"
+        },
+        {
+            "COMMAND": "[1780493353.324][INFO]: [940ca2afba045faf8b62699017acfd04] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div/*[contains(text(),'Thanks')]\"\n}\n",
+            "RESPONSE": "[1780493353.338][INFO]: [940ca2afba045faf8b62699017acfd04] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.1AF184FDD557B5AF9633808287911519.d.217F24D45FD822F2C0A316D029E2C8B6.e.153\"\n}\n"
+        },
+        {
+            "COMMAND": "[1780493353.360][INFO]: [940ca2afba045faf8b62699017acfd04] COMMAND GetElementText {\n   \"id\": \"f.1AF184FDD557B5AF9633808287911519.d.217F24D45FD822F2C0A316D029E2C8B6.e.153\"\n}\n",
+            "RESPONSE": "[1780493353.376][INFO]: [940ca2afba045faf8b62699017acfd04] RESPONSE GetElementText \"Thanks for your response, Automation Wizard!\"\n"
+        }
+    ]
+}
